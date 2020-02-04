@@ -6,4 +6,4 @@ Si vous souhaitez contribuer à notre projet je vous invite à consulter les gui
 * Mapping
 
 * Contenu
-* * Items
+* Items
