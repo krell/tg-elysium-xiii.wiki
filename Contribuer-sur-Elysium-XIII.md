@@ -1,9 +1,6 @@
-Bienvenue sur le wiki Space Station 13 Elysium
+Bienvenue sur le Wiki Space Station 13,
 
-Si vous souhaitez contribuer à notre projet je vous invite à consulter les guides suivant afin de comprendre comment modifier le code source du jeu et quel comportement adopter pour éviter les conflits.
+Ce projet francophone a pour objectif de réunir les joueurs sur un codebase tg que nous modifions pour le rendre plus fun et axé sur les délires de notre communauté.
+Ce wiki vous enseignera les bases du mapping, de l'ajout de contenu, du comportement et des règles à suivre pour pouvoir contribuer. N'hésiter pas à venir nous poser des questions sur notre discord, on ne mord pas !
 
-
-* Mapping
-
-* Contenu
-** Items
+<< EN CONSTRUCTION >>
