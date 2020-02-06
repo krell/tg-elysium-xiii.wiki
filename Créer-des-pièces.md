@@ -1,6 +1,6 @@
 Si vous souhaitez contribuer modestement vous pouvez créer de simple pièce qui pourront simplement être intégré dans des cartes de station plus ambitieuse.
 
-# Créer une map dans Dream Maker
+# Créer une map ne contenant qu'une pièce dans Dream Maker
 
 Le fichier map ne doit pas être positionné n'importe ou, vous devez le placer dans le répertoire _map/rooms/<catégorie>
 Le répertoire <catégorie> à la thématique de votre pièce.
