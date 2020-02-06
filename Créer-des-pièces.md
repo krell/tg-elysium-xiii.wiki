@@ -10,7 +10,7 @@ Exemple:
 * Pièce contenant une chambre ou un bloc opératoire ==> medbay
 * Etc...
 
-**Nommage du fichier**
+## Nommage du fichier
 Votre fichier doit respecter la convention de nommage suivante : <nom-piece>_<pseudo>_<dimension>.dmm
 
 Exemple:
